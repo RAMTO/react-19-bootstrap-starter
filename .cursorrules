@@ -12,6 +12,7 @@
 - Use pnpm when adding dependencies
 - Be mindful if dependencies are for development and use the appropriate flags
 - Always check for errors and warning in the console
+- Always lint and build the project and make sure no errors and warnings are present
 
 ## Coding Standards
 
@@ -19,6 +20,7 @@
 - Use proper TypeScript types for all variables, functions and return types
 - Use barrel imports
 - Always use relative imports
+- Do not write self explanatory comments
 
 ## Best Practices
 
