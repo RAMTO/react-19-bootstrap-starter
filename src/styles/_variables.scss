@@ -1,5 +1,5 @@
 // Colors
-$lime:            #28eb9b;
+$purple:            #594ed6;
 $white:           #ffffff;
 $dark:            #3E4858;
 $darker:          #181e27;
@@ -10,9 +10,9 @@ $yellow:          #ffa053;
 $blue:            #5a6cde;
 $light:           #ebf1fa;
 
-$primary:         $lime;
+$primary:         $purple;
 $secondary:       $dark;
-$success:         $lime;
+$success:         $green;
 $danger:          $red;
 $warning:         $yellow;
 $info:            $blue;
@@ -50,7 +50,7 @@ $spacers: (
 $body-color:                $darker;
 $body-bg:                   $white;
 
-$font-family-base:         'Titillium Web', sans-serif;
+$font-family-base:         'Lato', sans-serif;
 
 // Responsive typography
 $headings: (

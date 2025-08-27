@@ -2,7 +2,6 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom';
 
 import Home from '../pages/Home.tsx';
 import Styleguide from '../pages/Styleguide.tsx';
-import RWD from '../pages/RWD.tsx';
 import NotFound from '../pages/NotFound.tsx';
 
 import Layout from './Layout.tsx';
@@ -22,14 +21,6 @@ function App() {
       element: (
         <Layout>
           <Styleguide />
-        </Layout>
-      ),
-    },
-    {
-      path: 'rwd',
-      element: (
-        <Layout>
-          <RWD />
         </Layout>
       ),
     },
